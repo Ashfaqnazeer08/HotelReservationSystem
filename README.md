@@ -1,7 +1,7 @@
 # Hotel Reservation System
 
 ## Description
-In hotels, for good service it is needed to manage reservations well, so smooth work is done then customers are happy. First part is used at last, because manual ways was used by many small hotels, like writing to paper or to simple sheets. Because of that errors are made like double booking, lost records, slow finding info as well as no real-time update. So bad effect is given to work and to customer feeling, not only that delays are also happened.
+The Online Room Reservation System is a Java-based application designed to automate hotel operations by replacing manual, paper-based booking processes with a streamlined digital solution. It features secure user authentication, guest registration, and real-time reservation management integrated with a structured database to prevent booking conflicts. The system also incorporates dynamic billing and reporting tools to enhance operational efficiency and resource management for resort staff.
 
 ## Repository Link
 **GitHub Repository:** https://github.com/Ashfaqnazeer08/HotelReservationSystem.git
